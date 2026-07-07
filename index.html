@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daksh Upadhyay | Digital Design Exhibition</title>
+    <meta name="description" content="Portfolio of Daksh Upadhyay - Graphic Designer creating visual systems, advertising campaigns, branding, and memorable stories.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Cormorant+Garamond:wght@400;600&family=Inter:wght@300;400;500;700&family=Oswald:wght@500;700&family=Space+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lenis (Smooth Scrolling) & GSAP -->
+    <script src="https://unpkg.com/@studio-freight/lenis@1.0.39/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <div class="nav-logo">DAKSH UPADHYAY</div>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#selected-works" class="nav-link">Selected Works</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Grain Overlay for cinematic feel -->
+    <div class="grain-overlay"></div>
+
+    <!-- Background Watermark -->
+    <div class="hero-text-mask">
+        <h1 class="hero-title">PORTFOLIO</h1>
+    </div>
+
+    <!-- Global Ambient Lighting -->
+    <div class="global-gradient-bg"></div>
+    <div class="hero-ambient-light" id="cursor-light"></div>
+    <div class="hero-ambient-light light-2" id="cursor-light-2"></div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="custom-cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"><span class="cursor-text">VIEW</span></div>
+
+    <!-- Main Content -->
+    <main id="smooth-wrapper">
+        <div id="smooth-content">
+            
+            <!-- Hero Section -->
+            <section class="hero" id="hero">
+                
+                <!-- Hero Content -->
+                <div class="hero-content">
+                    <div class="hero-editorial">
+                        <div class="line-mask">
+                            <p class="micro-caption">SELECTED WORKS &copy; 2026</p>
+                        </div>
+                        <div class="line-mask" style="margin: 20px 0;">
+                            <p class="hero-subtitle">Daksh Upadhyay</p>
+                        </div>
+                        <div class="line-mask">
+                            <p class="hero-role">Graphic Designer & Art Director</p>
+                        </div>
+                        <div class="line-mask">
+                            <p class="hero-location">22.3072&deg; N, 73.1812&deg; E — IND</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Scroll Indicator -->
+                <div class="scroll-indicator">
+                    <div class="scroll-line"></div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section class="about" id="about">
+                <div class="grid-container about-grid">
+                    <div class="about-large-text">
+                        <div class="line-mask"><h2 class="about-line">Design is not just</h2></div>
+                        <div class="line-mask"><h2 class="about-line">what you see.</h2></div>
+                        <div class="line-mask"><h2 class="about-line">It is the story</h2></div>
+                        <div class="line-mask"><h2 class="about-line">you remember.</h2></div>
+                    </div>
+                    
+                    <div class="about-editorial-text">
+                        <div class="line-mask"><p class="about-p">Specializing in visual systems, intentional branding,</p></div>
+                        <div class="line-mask"><p class="about-p">and atmospheric advertising campaigns. Every</p></div>
+                        <div class="line-mask"><p class="about-p">pixel must serve the narrative. The philosophy</p></div>
+                        <div class="line-mask"><p class="about-p">is simple: The artwork is always the hero.</p></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Selected Works Anchor -->
+            <div id="selected-works" class="section-anchor"></div>
+
+            <!-- MEGSAN Project -->
+            <section class="project megsan" id="megsan">
+                
+                <!-- Bespoke Start: Massive Numbering & Hero Image -->
+                <div class="grid-container project-header">
+                    <div class="project-title-wrap col-12">
+                        <div class="section-number">[ 01 ]</div>
+                        <h2 class="project-title megsan-font">Megsan</h2>
+                        <div class="fine-divider"></div>
+                        <p class="project-meta megsan-font">Corporate Identity / Visual System / Swiss-Inspired</p>
+                    </div>
+                </div>
+                
+                <!-- 1. Massive Hero Block (Bespoke Rhythm) -->
+                <div class="grid-container project-hero-artwork reveal-fade">
+                    <div class="img-wrapper col-12">
+                        <img class="lightbox-img" data-project="Megsan" data-title="Megsan Group Logo" src="megsan mockups/megsan group logo mockup.jpg" alt="Megsan Group Logo">
+                    </div>
+                    <div class="col-12">
+                        <p class="micro-caption">Fig 1.0 &mdash; Megsan Group Primary Identity</p>
+                    </div>
+                </div>
+
+                <!-- 2. Editorial Story -->
+                <div class="grid-container project-story">
+                    <div class="story-col reveal-slide">
+                        <h3 class="story-heading megsan-font">Brand Story</h3>
+                        <p class="story-text">Building a structured and professional identity. The challenge was to create a logo system and corporate branding that felt cohesive, trustworthy, and heavily inspired by Swiss design principles. The solution relies on strict grid systems, clear typography, and a balanced visual hierarchy.</p>
+                    </div>
+                </div>
+
+                <!-- 3. Medium Supporting Gallery (Asymmetrical) -->
+                <div class="grid-container project-featured">
+                    <div class="img-wrapper col-7 reveal-fade">
+                        <img class="lightbox-img" data-project="Megsan" data-title="Megsan Group Logo Alternate" src="megsan mockups/megsan group logo mockup 2.jpg" alt="Megsan Group Logo Alternate">
+                    </div>
+                    <div class="img-wrapper col-5 reveal-fade delay-1">
+                        <img class="lightbox-img" data-project="Megsan" data-title="Megsan Edu Logo" src="megsan mockups/megsan edu logo mockup.jpg" alt="Megsan Edu Logo">
+                    </div>
+                </div>
+
+                <!-- 4. Brand Assets (Asymmetrical grid) -->
+                <div class="grid-container project-featured">
+                    <div class="img-wrapper col-8 reveal-fade">
+                        <img class="lightbox-img" data-project="Megsan" data-title="Brochure Cover" src="megsan mockups/brochure cover page mockup.png" alt="Brochure Cover">
+                    </div>
+                    <div class="img-wrapper col-4 reveal-fade delay-1">
+                        <img class="lightbox-img" data-project="Megsan" data-title="Brochure Inside Pages" src="megsan mockups/brochure inside pages mockup.png" alt="Brochure Inside">
+                    </div>
+                    
+                    <div class="img-wrapper col-4 reveal-fade">
+                        <img class="lightbox-img" data-project="Megsan" data-title="Brochure End Page" src="megsan mockups/brochure end page mockup.png" alt="Brochure End">
+                    </div>
+                    <div class="img-wrapper col-8 reveal-fade delay-1">
+                        <img class="lightbox-img" data-project="Megsan" data-title="Flyer Layout" src="megsan mockups/flyer mockup.png" alt="Flyer Layout">
+                    </div>
+                </div>
+
+                <!-- 5. Mockups & Nexus (Equal sizes) -->
+                <div class="grid-container project-featured">
+                    <div class="img-wrapper col-4 reveal-fade">
+                        <img class="lightbox-img" data-project="Megsan" data-title="Flyers Mockup" src="megsan mockups/megsan flyers mockup.png" alt="Megsan Flyers">
+                    </div>
+                    <div class="img-wrapper col-4 reveal-fade delay-1">
+                        <img class="lightbox-img" data-project="Megsan" data-title="Hoarding Mockup" src="megsan mockups/megsan hoarding mockup.jpg" alt="Hoarding">
+                    </div>
+                    <div class="img-wrapper col-4 reveal-fade delay-2">
+                        <img class="lightbox-img" data-project="Megsan" data-title="Megsan Nexus" src="megsan mockups/megsan nexus mockup.jpg" alt="Megsan Nexus Logo">
+                    </div>
+                </div>
+
+                <!-- 6. Christmas Campaign (Full width) -->
+                <div class="grid-container project-featured">
+                    <div class="img-wrapper col-12 reveal-fade">
+                        <img class="lightbox-img" data-project="Megsan" data-title="Christmas Campaign" src="megsan mockups/christmas 3.jpg" alt="Christmas Flyer">
+                    </div>
+                </div>
+            </section>
+
+            <!-- ZENORA Project -->
+            <section class="project zenora" id="zenora">
+                
+                <!-- Project Header -->
+                <div class="grid-container project-header">
+                    <div class="project-title-wrap col-12">
+                        <div class="section-number" style="color: rgba(255, 235, 215, 0.05);">[ 02 ]</div>
+                        <h2 class="project-title zenora-font">Zenora</h2>
+                        <div class="fine-divider" style="background-color: rgba(255, 235, 215, 0.1);"></div>
+                        <p class="project-meta zenora-font">Premium Café / Gen-Z Lifestyle / Vibrant Identity</p>
+                    </div>
+                </div>
+
+                <!-- 1. Hero Artwork -->
+                <div class="grid-container project-hero-artwork reveal-fade">
+                    <div class="img-wrapper col-12 zenora-shadow">
+                        <img class="lightbox-img" data-project="Zenora" data-title="Zenora Identity Mockup" src="zenora ad campaign/zenora mockup.png" alt="Zenora Identity Mockup">
+                    </div>
+                </div>
+
+                <!-- 2. Editorial Story -->
+                <div class="grid-container project-story">
+                    <div class="story-col reveal-slide">
+                        <h3 class="story-heading zenora-font">Brand Story</h3>
+                        <p class="story-text">Fresh ingredients meet a playful, Gen-Z lifestyle. Zenora's campaign relies on warm, organic compositions, expressive typography, and mouth-watering photography. The visual language breaks away from rigid structures, allowing colors to breathe and the energy of the café to take center stage.</p>
+                    </div>
+                </div>
+
+                <!-- 3. Large Campaign Posters -->
+                <div class="grid-container project-featured">
+                    <div class="img-wrapper col-6 reveal-fade">
+                        <img class="lightbox-img" data-project="Zenora" data-title="Croissant Campaign" src="zenora ad campaign/Croissant .png" alt="Croissant Campaign">
+                    </div>
+                    <div class="img-wrapper col-6 reveal-fade delay-1">
+                        <img class="lightbox-img" data-project="Zenora" data-title="Boba Tea Campaign" src="zenora ad campaign/boba tea poster.png" alt="Boba Tea Campaign">
+                    </div>
+                </div>
+
+                <!-- 4. Menu Presentation -->
+                <div class="grid-container project-featured">
+                    <div class="img-wrapper col-12 reveal-fade">
+                        <img class="lightbox-img" data-project="Zenora" data-title="Zenora Menu" src="zenora ad campaign/zenora menu.png" alt="Zenora Menu">
+                    </div>
+                </div>
+
+                <!-- 5. Brand Mockups & Posters (Asymmetrical Playful Grid) -->
+                <div class="grid-container project-featured">
+                    <div class="img-wrapper col-8 reveal-fade">
+                        <img class="lightbox-img" data-project="Zenora" data-title="Matcha Donut" src="zenora ad campaign/matcha donut.jpg" alt="Matcha Donut">
+                    </div>
+                    <div class="img-wrapper col-4 reveal-fade delay-1">
+                        <img class="lightbox-img" data-project="Zenora" data-title="Croissant Style 2" src="zenora ad campaign/Croissant 2.png" alt="Croissant Secondary">
+                    </div>
+                </div>
+
+                <!-- 6. Supporting Posters (Tri-grid) -->
+                <div class="grid-container project-featured">
+                    <div class="img-wrapper col-4 reveal-fade">
+                        <img class="lightbox-img" data-project="Zenora" data-title="Coconut Ice Cream" src="zenora ad campaign/coconut ice cream poster.png" alt="Coconut Ice Cream">
+                    </div>
+                    <div class="img-wrapper col-4 reveal-fade delay-1">
+                        <img class="lightbox-img" data-project="Zenora" data-title="Iced Matcha" src="zenora ad campaign/iced matcha poster.png" alt="Iced Matcha">
+                    </div>
+                    <div class="img-wrapper col-4 reveal-fade delay-2">
+                        <img class="lightbox-img" data-project="Zenora" data-title="Donut Promo" src="zenora ad campaign/donut poster 2.png" alt="Donut Promo">
+                    </div>
+                </div>
+
+                <!-- 7. Final Playful Assets -->
+                <div class="grid-container project-featured">
+                    <div class="img-wrapper col-3 reveal-fade">
+                        <img class="lightbox-img" data-project="Zenora" data-title="Croissant Style 3" src="zenora ad campaign/Croissant 3.png" alt="Croissant Style 3">
+                    </div>
+                    <div class="img-wrapper col-3 reveal-fade delay-1">
+                        <img class="lightbox-img" data-project="Zenora" data-title="Boba Tea Alternative" src="zenora ad campaign/boba tea poster 2.png" alt="Boba Alternative">
+                    </div>
+                    <div class="img-wrapper col-3 reveal-fade delay-2">
+                        <img class="lightbox-img" data-project="Zenora" data-title="Coconut Ice Cream Alternative" src="zenora ad campaign/coconut ice cream poster 2.png" alt="Coconut Alternative">
+                    </div>
+                    <div class="img-wrapper col-3 reveal-fade delay-3">
+                        <img class="lightbox-img" data-project="Zenora" data-title="Iced Matcha Alternative" src="zenora ad campaign/iced matcha poster 2.png" alt="Iced Matcha Alternative">
+                    </div>
+                </div>
+                
+                <!-- 8. Real-world Mockups -->
+                <div class="grid-container project-featured">
+                    <div class="img-wrapper col-6 reveal-fade">
+                        <img class="lightbox-img" data-project="Zenora" data-title="Menu Mockup" src="poster mockups/zenora menu mockup.jpg" alt="Zenora Menu Mockup">
+                    </div>
+                    <div class="img-wrapper col-6 reveal-fade delay-1">
+                        <img class="lightbox-img" data-project="Zenora" data-title="Croissant Ad Mockup" src="poster mockups/zenora croissant mockup.jpg" alt="Zenora Croissant Mockup">
+                    </div>
+                </div>
+            </section>
+
+            <!-- PORSCHE 911 Project -->
+            <section class="project porsche" id="porsche">
+                
+                <!-- Bespoke Start: Massive Editorial Quote -->
+                <div class="grid-container" style="padding-top: 100px; padding-bottom: 50px;">
+                    <div class="col-12 reveal-fade">
+                        <h3 class="jordan-statement" style="font-size: 11vw; letter-spacing: -0.05em; color: #dd2a20;">PURE ADRENALINE.</h3>
+                    </div>
+                </div>
+
+                <!-- Project Header -->
+                <div class="grid-container project-header">
+                    <div class="project-title-wrap col-12">
+                        <div class="section-number" style="color: rgba(221, 42, 32, 0.05);">[ 03 ]</div>
+                        <h2 class="project-title porsche-font">Porsche 911</h2>
+                        <div class="fine-divider" style="background-color: rgba(221, 42, 32, 0.2);"></div>
+                        <p class="project-meta porsche-font">Automotive Advertising / Performance / Pure Adrenaline</p>
+                    </div>
+                </div>
+
+                <!-- 1. Cinematic Hero Artwork (Massive Full Width) -->
+                <div class="grid-container wide project-hero-artwork reveal-fade">
+                    <div class="img-wrapper col-12">
+                        <img class="lightbox-img" data-project="Porsche" data-title="Porsche 911 Lead" src="porche 911/porche 911 poster.png" alt="Porsche 911 Hero">
+                    </div>
+                    <div class="col-12" style="padding: 0 40px;">
+                        <p class="micro-caption" style="color: #dd2a20;">Fig 3.0 &mdash; Lead Automotive Campaign Poster</p>
+                    </div>
+                </div>
+
+                <!-- 2. Bold Editorial Story -->
+                <div class="grid-container project-story">
+                    <div class="story-col reveal-slide">
+                        <h3 class="story-heading porsche-font">Brand Story</h3>
+                        <p class="story-text">Power. Speed. Aggression. The visual language for the legendary Porsche 911 focuses on raw performance and cinematic storytelling. Utilizing oversized typography, high-contrast imagery, and dramatic negative space, the campaign captures the relentless adrenaline of automotive excellence.</p>
+                    </div>
+                </div>
+
+                <!-- 3. Cinematic Supporting Poster (Full Width) -->
+                <div class="grid-container project-featured">
+                    <div class="img-wrapper col-12 reveal-fade">
+                        <img class="lightbox-img" data-project="Porsche" data-title="Porsche 911 Profile" src="porche 911/porche 911 poster 2.png" alt="Porsche 911 Profile">
+                    </div>
+                </div>
+
+                <!-- 4. Aggressive Split Layout -->
+                <div class="grid-container project-featured">
+                    <div class="img-wrapper col-6 reveal-fade">
+                        <img class="lightbox-img" data-project="Porsche" data-title="Porsche 911 Action" src="porche 911/porche 911 poster 3.png" alt="Porsche 911 Action">
+                    </div>
+                    <div class="img-wrapper col-6 reveal-fade delay-1">
+                        <img class="lightbox-img" data-project="Porsche" data-title="Porsche 911 Rear" src="porche 911/porche 911 poster 4.png" alt="Porsche 911 Rear">
+                    </div>
+                </div>
+
+                <!-- 5. Massive Outdoor Mockups -->
+                <div class="grid-container wide project-featured">
+                    <div class="img-wrapper col-6 reveal-fade">
+                        <img class="lightbox-img" data-project="Porsche" data-title="Street Mockup" src="poster mockups/porsche 911 mockup 1.jpg" alt="Porsche Street Mockup">
+                    </div>
+                    <div class="img-wrapper col-6 reveal-fade delay-1">
+                        <img class="lightbox-img" data-project="Porsche" data-title="Billboard Mockup" src="poster mockups/porsche 911 mockup 2.jpg" alt="Porsche Billboard Mockup">
+                    </div>
+                </div>
+            </section>
+
+            <!-- GOBOULT Project -->
+            <section class="project goboult" id="goboult">
+                
+                <!-- Bespoke Start: Massive Negative Space -->
+                <div style="height: 35vh; width: 100%;"></div>
+
+                <!-- Project Header -->
+                <div class="grid-container project-header">
+                    <div class="project-title-wrap col-12">
+                        <div class="section-number" style="color: rgba(255, 255, 255, 0.03); font-family: monospace;">[ 04 ]</div>
+                        <h2 class="project-title goboult-font">Goboult</h2>
+                        <div class="fine-divider"></div>
+                        <p class="project-meta goboult-font" style="font-family: monospace;">SYS.REQ / SMART TECH / MNML</p>
+                    </div>
+                </div>
+
+                <!-- 1. Hero Product (Massive Full Width) -->
+                <div class="grid-container project-hero-artwork reveal-fade">
+                    <div class="img-wrapper col-12" style="border: 1px solid rgba(255,255,255,0.05); padding: 1px;">
+                        <img class="lightbox-img" data-project="Goboult" data-title="Goboult Hero Product" src="poster mockups/goboult mockup.jpg" alt="Goboult Hero Mockup">
+                    </div>
+                    <div class="col-12" style="display: flex; justify-content: space-between; margin-top: 15px;">
+                        <p class="micro-caption" style="font-family: monospace;">[+] CROSSHAIR LOCK</p>
+                        <p class="micro-caption" style="font-family: monospace;">SYS.ACTIVE</p>
+                    </div>
+                </div>
+
+                <!-- 2. Minimalist Story -->
+                <div class="grid-container project-story">
+                    <div class="story-col reveal-slide">
+                        <h3 class="story-heading goboult-font">Brand Story</h3>
+                        <p class="story-text">Sleek. Intelligent. Minimal. The Goboult identity is designed for a premium tech market. The visual direction utilizes deep contrasts, precise typography, and dark-mode aesthetics to present the product not just as a tool, but as a lifestyle upgrade.</p>
+                    </div>
+                </div>
+
+                <!-- 3. Tech Posters (Tri-Grid) -->
+                <div class="grid-container wide project-featured">
+                    <div class="img-wrapper col-4 reveal-fade">
+                        <img class="lightbox-img" data-project="Goboult" data-title="Goboult Tech Profile" src="goboult/goboult pro poster.png" alt="Goboult Tech Profile">
+                    </div>
+                    <div class="img-wrapper col-4 reveal-fade delay-1">
+                        <img class="lightbox-img" data-project="Goboult" data-title="Goboult Features" src="goboult/goboult pro poster 2.png" alt="Goboult Features">
+                    </div>
+                    <div class="img-wrapper col-4 reveal-fade delay-2">
+                        <img class="lightbox-img" data-project="Goboult" data-title="Goboult Lifestyle" src="goboult/goboult pro poster 3.png" alt="Goboult Lifestyle">
+                    </div>
+                </div>
+            </section>
+
+            <!-- AIR JORDAN Project -->
+            <section class="project jordan" id="jordan">
+                
+                <!-- Project Header -->
+                <div class="grid-container project-header">
+                    <div class="project-title-wrap col-12">
+                        <div class="section-number" style="color: rgba(221, 42, 32, 0.05);">[ 05 ]</div>
+                        <h2 class="project-title jordan-font">Air Jordan</h2>
+                        <div class="fine-divider" style="background-color: rgba(221, 42, 32, 0.2);"></div>
+                        <p class="project-meta jordan-font">Streetwear / Motion / Culture</p>
+                    </div>
+                </div>
+
+                <!-- 1. Massive Hero Poster -->
+                <div class="grid-container wide project-hero-artwork reveal-fade">
+                    <div class="img-wrapper col-12">
+                        <img class="lightbox-img" data-project="Jordan" data-title="Air Jordan Poster" src="air jordan poster.png" alt="Air Jordan Poster">
+                    </div>
+                </div>
+
+                <!-- 2. Bold Style Statement -->
+                <div class="grid-container project-story">
+                    <div class="story-col reveal-slide" style="grid-column: 2 / 12; text-align: center; padding: 120px 0;">
+                        <h3 class="jordan-statement">DEFY GRAVITY.</h3>
+                        <p class="story-text" style="font-size: 24px; font-weight: 300; margin-top: 40px;">A visual study in motion, heritage, and relentless momentum. Designed to capture the raw energy of sneaker culture, the composition relies on extreme contrast, dynamic angles, and unapologetic scale.</p>
+                    </div>
+                </div>
+
+                <!-- 3. Massive Mockup -->
+                <div class="grid-container wide project-featured">
+                    <div class="img-wrapper col-12 reveal-fade">
+                        <img class="lightbox-img" data-project="Jordan" data-title="Air Jordan Mockup" src="poster mockups/air jordan mockup.jpg" alt="Air Jordan Mockup">
+                    </div>
+                </div>
+            </section>
+
+            <!-- FOOTER / CONTACT (Curtain Reveal via GSAP) -->
+            <footer class="footer" id="contact">
+                <div class="grid-container">
+                    <div class="col-12 footer-content">
+                        <h2 class="footer-title">Let's talk.</h2>
+                        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=dakshupadhyay0611@gmail.com" target="_blank" rel="noopener noreferrer" class="footer-email">dakshupadhyay0611@gmail.com</a>
+                        
+                        <div class="footer-bottom">
+                            <div class="footer-links">
+                                <a href="https://www.instagram.com/art.of.daksh/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                                <a href="https://www.linkedin.com/in/daksh-upadhyay-22748a41b" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                            </div>
+                            <div class="footer-copy">
+                                &copy; 2026 Antigravity. All rights reserved.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+    </main>
+
+    <!-- Fullscreen Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-overlay"></div>
+        
+        <div class="lightbox-top-bar">
+            <div class="lightbox-counter"><span id="lb-current">1</span> / <span id="lb-total">10</span></div>
+            <div class="lightbox-close" id="lb-close">CLOSE [ESC]</div>
+        </div>
+
+        <div class="lightbox-nav-area prev-area" id="lb-prev">
+            <div class="nav-arrow">PREV</div>
+        </div>
+
+        <div class="lightbox-content">
+            <img class="lightbox-main-img" id="lb-img" src="" alt="Fullscreen image">
+        </div>
+
+        <div class="lightbox-nav-area next-area" id="lb-next">
+            <div class="nav-arrow">NEXT</div>
+        </div>
+
+        <div class="lightbox-bottom-bar">
+            <div class="lightbox-title" id="lb-title">Image Title</div>
+            <div class="lightbox-project" id="lb-project">Project Name</div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
